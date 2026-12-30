@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no,interactive-widget=resizes-content">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ALI游戏小世界">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>ALI游戏小世界</title>
+<meta name="theme-color" content="#26194b">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="20 款卡通小游戏，打开就能玩。经典乐园里单人闯关，对战乐园里和朋友来一局 1V1、2V2 或 3V3。">
+<link rel="canonical" href="https://alistyles.github.io/aligamesgallery/">
+<meta property="og:url" content="https://alistyles.github.io/aligamesgallery/">
+<meta property="og:title" content="ALI游戏小世界">
+<meta property="og:description" content="经典闯关和好友对战，一共 20 款小游戏。点开就能玩！">
+<meta property="og:image" content="https://alistyles.github.io/aligamesgallery/icon.png">
+<link rel="icon" type="image/png" href="./icon.png">
+<link rel="apple-touch-icon" href="./icon.png">
+<style>
+*{box-sizing:border-box;touch-action:none;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#26194b;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+#stage{position:fixed;inset:0;overflow:hidden;top:env(safe-area-inset-top,0px);bottom:env(safe-area-inset-bottom,0px);left:env(safe-area-inset-left,0px);right:env(safe-area-inset-right,0px)}
+#world{position:absolute;top:0;left:0;width:100%;height:100%;display:block;outline:none}
+#world.sideways{left:50%;top:50%;transform:translate(-50%,-50%) rotate(90deg)}
+body{overscroll-behavior:none}
+#loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:1rem;flex-direction:column;pointer-events:none;color:#fff3c2;font-weight:800;font-size:1.15rem;background:radial-gradient(ellipse at 50% 42%,#5e3394,#241746 75%)}#loading img{width:clamp(76px,13vmin,120px);height:auto}
+#loading{pointer-events:auto;z-index:2;text-align:center;padding:25px}
+#loading img{border-radius:24%;box-shadow:0 6px 0 #24173b;animation:hop 1.2s ease-in-out infinite}
+#again{font:700 16px inherit;color:#3b205d;border:none;border-radius:22px;padding:13px 32px;background:#ffcf47;font-weight:bold}
+@keyframes hop{50%{transform:translateY(-8px) rotate(-3deg)}}
+@media(prefers-reduced-motion:reduce){#loading img{animation:none}}
+</style></head>
+<body><main id="stage"><canvas id="world" tabindex="0" role="application" aria-label="ALI游戏小世界。经典和对战各十款，点游戏开始，支持手指拖动和点按。用数字键选游戏，方向键移动，空格行动，Esc 返回。"></canvas></main>
+<div id="loading"><img src="./icon.png" alt=""><span id="opening">正在打开 ALI 游戏小世界…</span><button id="again" hidden onclick="location.reload()">重新加载</button></div>
+<script>
+function tryAgain(){var p=document.getElementById('opening');if(p){p.textContent='游戏还没加载好，检查网络后再试试';document.getElementById('again').hidden=false}}
+addEventListener('error',tryAgain);setTimeout(tryAgain,14000)
+if('serviceWorker' in navigator)addEventListener('load',function(){
+ navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(function(){})
+})
+</script>
+<noscript>请启用 JavaScript 后重新打开游戏。</noscript>
+<script defer onerror="tryAgain()" src="./vendor-f671e8b895.js"></script>
+<script defer onerror="tryAgain()" src="./play-48147c952d.js"></script>
+</body></html>
