@@ -1,5 +1,5 @@
-const key='ali-gallery-cf6e628a863843',root=self.registration.scope
-const shell=["", "play-2a3ed93980.js", "vendor-f671e8b895.js", "icon.png"]
+const key='ali-gallery-3b85c0d6315ee2',root=self.registration.scope
+const shell=["", "play-ba49e72444.js", "vendor-f671e8b895.js", "icon.png"]
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(key)
  await cache.addAll(shell.map(path=>new Request(root+path,{cache:'reload'})))
