@@ -8,11 +8,11 @@
 <title>ALI游戏小世界</title>
 <meta name="theme-color" content="#26194b">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="20 款卡通小游戏，打开就能玩。经典乐园里单人闯关，对战乐园里和朋友来一局 1V1、2V2 或 3V3。">
+<meta name="description" content="60 款卡通小游戏，打开就能玩。经典乐园里单人闯关，对战乐园里和朋友来一局 1V1、2V2 或 3V3。">
 <link rel="canonical" href="https://alistyles.github.io/aligamesgallery/">
 <meta property="og:url" content="https://alistyles.github.io/aligamesgallery/">
 <meta property="og:title" content="ALI游戏小世界">
-<meta property="og:description" content="经典闯关和好友对战，一共 20 款小游戏。点开就能玩！">
+<meta property="og:description" content="经典闯关和好友对战，一共 60 款小游戏。点开就能玩！">
 <meta property="og:image" content="https://alistyles.github.io/aligamesgallery/icon.png">
 <link rel="icon" type="image/png" href="./icon.png">
 <link rel="apple-touch-icon" href="./icon.png">
@@ -30,7 +30,7 @@ body{overscroll-behavior:none}
 @keyframes hop{50%{transform:translateY(-8px) rotate(-3deg)}}
 @media(prefers-reduced-motion:reduce){#loading img{animation:none}}
 </style></head>
-<body><main id="stage"><canvas id="world" tabindex="0" role="application" aria-label="ALI游戏小世界。经典和对战各十款，点游戏开始，支持手指拖动和点按。用数字键选游戏，方向键移动，空格行动，Esc 返回。"></canvas></main>
+<body><main id="stage"><canvas id="world" tabindex="0" role="application" aria-label="ALI游戏小世界。经典和对战各三十款，点游戏开始，支持手指拖动和点按。用数字键选游戏，方向键移动，空格行动，Esc 返回。"></canvas></main>
 <div id="loading"><img src="./icon.png" alt=""><span id="opening">正在打开 ALI 游戏小世界…</span><button id="again" hidden onclick="location.reload()">重新加载</button></div>
 <script>
 function tryAgain(){var p=document.getElementById('opening');if(p){p.textContent='游戏还没加载好，检查网络后再试试';document.getElementById('again').hidden=false}}
@@ -41,5 +41,5 @@ if('serviceWorker' in navigator)addEventListener('load',function(){
 </script>
 <noscript>请启用 JavaScript 后重新打开游戏。</noscript>
 <script defer onerror="tryAgain()" src="./vendor-f671e8b895.js"></script>
-<script defer onerror="tryAgain()" src="./play-ba49e72444.js"></script>
+<script defer onerror="tryAgain()" src="./play-a77078aad8.js"></script>
 </body></html>
